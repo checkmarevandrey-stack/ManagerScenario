@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<scenarios>
+    <scenario category="Регистрация" created="2026-12-10" description="Проверка входа по логину и паролю" id="1" name="Авторизация на сайте" status="READY">
+        <step action="Открыть страницу входа" duration="5" expected="Появилась форма авторизации"/>
+        <step action="Ввести корректный логин и пароль" duration="3" expected="Поля заполнены"/>
+        <step action="Нажать кнопку «Войти»" duration="4" expected="Открылась личная страница"/>
+    </scenario>
+    <scenario category="Регистрация" created="2026-12-11" description="Проверка сброса пароля по почте" id="2" name="Восстановление пароля" status="COMPLETED">
+        <step action="Перейти по ссылке «Забыли пароль?»" duration="3" expected="Открылась форма сброса"/>
+        <step action="Ввести зарегистрированный e-mail" duration="2" expected="Поле заполнено"/>
+        <step action="Нажать «Отправить»" duration="4" expected="Показано сообщение о письме"/>
+    </scenario>
+    <scenario category="Оплата" created="2026-12-12" description="Проверка оплаты в два шага" id="3" name="Оплата заказа картой" status="COMPLETED">
+        <step action="Открыть корзину" duration="5" expected="Корзина загрузилась"/>
+        <step action="Нажать «Оплатить»" duration="3" expected="Появилось окно оплаты"/>
+        <step action="Ввести данные карты и подтвердить" duration="10" expected="Показано «Оплата прошла»"/>
+    </scenario>
+    <scenario category="Каталог" created="2026-12-13" description="Проверка строки поиска" id="4" name="Поиск товара в каталоге" status="DRAFT">
+        <step action="Ввести название товара в поиск" duration="4" expected="Выпал список подсказок"/>
+        <step action="Выбрать первый результат" duration="5" expected="Открылась карточка товара"/>
+    </scenario>
+</scenarios>

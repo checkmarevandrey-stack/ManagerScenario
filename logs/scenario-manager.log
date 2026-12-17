@@ -1,0 +1,24 @@
+2026-12-15 09:24:00 [INFO ] ru.course.scenariomanager.Main - Приложение запущено, параметры: {}
+2026-12-15 09:24:00 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Приложение запущено в консольном режиме
+2026-12-15 09:24:24 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Из файла scenarios.xml загружено 4 сценариев
+2026-12-15 09:24:49 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Поиск по тексту «Оплата»: найдено 1
+2026-12-15 09:26:07 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Прогон сценария Оплата заказа картой: Пройдено 2 из 3 шагов. Сценарий провален.
+2026-12-15 22:43:46 [INFO ] ru.course.scenariomanager.Main - Приложение запущено, параметры: {}
+2026-12-15 22:43:46 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Приложение запущено в консольном режиме
+2026-12-15 22:48:14 [INFO ] ru.course.scenariomanager.console.ConsoleUi - Пользователь завершил работу
+2026-12-15 22:48:14 [INFO ] ru.course.scenariomanager.Main - Приложение завершено
+2026-12-15 22:49:07 [INFO ] ru.course.scenariomanager.Main - Приложение запущено, параметры: --gui
+2026-12-15 22:49:09 [INFO ] ru.course.scenariomanager.gui.GuiApp - При запуске загружено сценариев из scenarios.xml: 4
+2026-12-15 22:49:09 [INFO ] ru.course.scenariomanager.gui.GuiApp - Графический интерфейс запущен
+2026-12-15 22:51:53 [INFO ] ru.course.scenariomanager.gui.GuiApp - Поиск в GUI по тексту «»: найдено 4
+2026-12-15 22:51:54 [INFO ] ru.course.scenariomanager.gui.GuiApp - Поиск в GUI по тексту «»: найдено 4
+2026-12-15 22:59:31 [INFO ] ru.course.scenariomanager.gui.GuiApp - Поиск в GUI по тексту «Поиск товара в каталоге»: найдено 1
+2026-12-15 23:03:11 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Восстановление пароля: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:03:22 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Восстановление пароля: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:03:31 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Восстановление пароля: Пройдено 2 из 3 шагов. Сценарий провален.
+2026-12-15 23:03:40 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Оплата заказа картой: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:04:01 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Оплата заказа картой: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:04:19 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Оплата заказа картой: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:05:29 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI выполнен прогон Оплата заказа картой: Пройдено 3 из 3 шагов. Сценарий успешно пройден.
+2026-12-15 23:05:57 [INFO ] ru.course.scenariomanager.gui.GuiApp - В GUI данные сохранены в scenarios.xml
+2026-12-15 23:06:03 [INFO ] ru.course.scenariomanager.Main - Приложение завершено

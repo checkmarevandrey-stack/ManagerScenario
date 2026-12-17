@@ -1,0 +1,66 @@
+/*
+ * Сценарий сборки Gradle для курсового проекта «Менеджер сценариев».
+ *
+ * Задачи:
+ *  gradlew test  - запуск unit-тестов (JUnit 5);
+ *  gradlew run  - запуск приложения в консольном режиме;
+ *  gradlew run --args="--gui" - запуск приложения с графическим интерфейсом (JavaFX);
+ *  gradlew shadowJar - сборка исполняемого jar-файла со всеми зависимостями
+ *  (результат: build/libs/ScenarioManager.jar);
+ *  gradlew javadoc - генерация документации в HTML-формате
+ *  (результат: build/docs/javadoc/index.html).
+ */
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.0.13'
+    id 'com.github.johnrengelman.shadow' version '7.1.2'
+}
+
+group = 'ru.course'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+javafx {
+    version = '17.0.2'
+    modules = ['javafx.controls']
+}
+
+dependencies {
+    implementation 'org.apache.logging.log4j:log4j-api:2.20.0'
+    implementation 'org.apache.logging.log4j:log4j-core:2.20.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.9.3'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 16
+}
+
+tasks.withType(Javadoc).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+test {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+    }
+}
+
+application {
+    mainClass = 'ru.course.scenariomanager.Main'
+}
+
+run {
+    standardInput = System.in
+}
+
+shadowJar {
+    archiveBaseName = 'ScenarioManager'
+    archiveClassifier = ''
+    archiveVersion = ''
+}

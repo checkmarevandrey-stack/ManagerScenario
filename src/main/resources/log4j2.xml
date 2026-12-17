@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Конфигурация Log4j2 (критерий 4.1):
+  1) Console-аппендер — вывод логов в консоль;
+  2) File-аппендер  — запись логов в файл logs/scenario-manager.log.
+-->
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} [%-5level] %logger{36} - %msg%n"/>
+        </Console>
+        <File name="FileLog" fileName="logs/scenario-manager.log">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%-5level] %logger{36} - %msg%n" charset="UTF-8"/>
+        </File>
+    </Appenders>
+    <Loggers>
+        <!-- Логировать классы приложения на уровне info и выше -->
+        <Logger name="ru.course.scenariomanager" level="info"/>
+        <Root level="warn">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLog"/>
+        </Root>
+    </Loggers>
+</Configuration>
